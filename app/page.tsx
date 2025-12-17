@@ -151,16 +151,16 @@ export default function AmigoSecreto() {
             <Gift className="w-12 h-12 text-white" />
           </div>
           <h1 className="text-3xl font-bold text-gray-800 mb-4">
-            Quem eu tirei no Amigo Secreto? 🎁
+            Quem é o amigue secrete do Leandro? 🎁
           </h1>
           <p className="text-gray-600 mb-8">
-            Descubra através das pistas e vote em quem você acha que é!
+            Receba as pistas e vote em quem você acha que é. Não seja bagre ao votar na pessoa errada!
           </p>
           <button
             onClick={() => setStage("clues")}
             className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all flex items-center gap-2 mx-auto"
           >
-            Começar Aventura
+            Bora lá
             <ChevronRight className="w-5 h-5" />
           </button>
         </div>
